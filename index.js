@@ -7,4 +7,4 @@ if(idade >= 18){
 }else{
     console.log("Voce nao é maior de idade")
 }
-
+console.log("Editado no github")
